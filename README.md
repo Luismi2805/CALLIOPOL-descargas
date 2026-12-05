@@ -1,3 +1,34 @@
+# CALLIOPOL y Explorador Policial
+
+## Programas disponibles
+
+| Programa | Qué es | Descarga |
+| --- | --- | --- |
+| **CALLIOPOL** | Suite portable para documentos, expedientes, fotografías, capturas, vídeos y mapas de relaciones. | [Descargar CALLIOPOL](https://github.com/Luismi2805/CALLIOPOL-descargas/releases/latest) |
+| **Explorador Policial** | Escritorio y explorador de archivos para organizar el trabajo y los casos. | [Descargar Explorador Policial](https://github.com/Luismi2805/CALLIOPOL-descargas/releases/download/explorador-v1.0/ExploradorPolicial-1.0.zip) |
+
+## Explorador Policial
+
+Explorador de archivos portable para Windows que reúne escritorio y carpetas de trabajo en una sola pantalla y se maneja como Windows.
+
+- Bloques y tableros por estado para ver los casos de un vistazo.
+- Creación de casos con su estructura de carpetas, plazos con aviso y notas en carpetas y archivos.
+- Pestañas, doble panel, vista rápida y búsqueda por nombre, notas y contenido de documentos.
+- Carpetas y archivos con contraseña (AES-256) y copias de seguridad.
+- Recorrido guiado la primera vez. Cabecera, escudo, fondo y estados a tu gusto en «Configurar».
+
+**Cómo empezar**
+
+1. [Descarga ExploradorPolicial-1.0.zip](https://github.com/Luismi2805/CALLIOPOL-descargas/releases/download/explorador-v1.0/ExploradorPolicial-1.0.zip).
+2. Descomprime todo su contenido en la carpeta donde quieras usarlo.
+3. Ejecuta **ExploradorPolicial.exe**. Para salir, botón **Salir**.
+
+No hay que instalar nada: funciona en Windows 10 y 11. Al no estar firmado, Windows puede mostrar un aviso la primera vez («Más información» › «Ejecutar de todas formas»).
+
+**Importante:** lo que muevas, renombres o borres en el programa cambia también en Windows. Si se pierde la contraseña de algo cifrado, no hay forma de recuperarlo. Los ajustes y las notas se guardan sin cifrar. Antes de usarlo con documentos reales, prueba con copias.
+
+---
+
 # CALLIOPOL
 
 Suite portable de nueve aplicaciones para trabajar con documentos, expedientes, fotografías, capturas web, vídeos y mapas de relaciones desde un único lanzador.
